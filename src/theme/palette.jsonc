@@ -1,6 +1,6 @@
 {
-  // Sakura Mochi Base24 palette from /home/oldjobobo/Projects/colorschemes/sakura-mochi-base24.yaml.
-  "base00": "#0B1026",
+  // Sakura Mochi palette aligned with the local Omarchy/Neovim theme.
+  "base00": "#0B0D11",
   "base01": "#123F22",
   "base02": "#3A6A52",
   "base03": "#869873",
@@ -16,8 +16,8 @@
   "base0D": "#50DE89",
   "base0E": "#F0B7CA",
   "base0F": "#A23D57",
-  "base10": "#09101D",
-  "base11": "#050814",
+  "base10": "#0B0D11",
+  "base11": "#0B0D11",
   "base12": "#FF4AAD",
   "base13": "#F3F0C8",
   "base14": "#7CF0A7",
@@ -26,8 +26,8 @@
   "base17": "#C85A79",
 
   // Semantic aliases.
-  "bg0": "#0B1026",
-  "bg1": "#09101D",
+  "bg0": "#0B0D11",
+  "bg1": "#0B0D11",
   "bg2": "#123F22",
   "bg3": "#1D4D32",
   "bg4": "#3A6A52",

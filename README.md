@@ -24,7 +24,7 @@ jq . themes/sakura-mochi-color-theme.json >/dev/null
 
 This theme is based on the local Omarchy Sakura Mochi Base24 palette:
 
-- Background: `#0B1026`
+- Background: `#0B0D11`
 - Foreground: `#F0B7CA`
 - Accent pink: `#FC0594`
 - Matcha green: `#50DE89`
