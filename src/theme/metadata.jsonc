@@ -1,0 +1,6 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Sakura Mochi",
+  "type": "dark",
+  "semanticHighlighting": true
+}

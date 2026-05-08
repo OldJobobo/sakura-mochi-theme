@@ -1,0 +1,171 @@
+{
+  "*.declaration": {
+    "bold": true
+  },
+  "*.defaultLibrary": {
+    "foreground": "@palette.rose"
+  },
+  "*.deprecated": {
+    "foreground": "@palette.muted",
+    "strikethrough": true
+  },
+  "*.readonly": {
+    "foreground": "@palette.warmBright"
+  },
+  "namespace": {
+    "foreground": "@palette.fg0"
+  },
+  "class": {
+    "foreground": "@palette.cream"
+  },
+  "class:python": {
+    "foreground": "@palette.cream"
+  },
+  "class.builtin:python": {
+    "foreground": "@palette.rose"
+  },
+  "enum": {
+    "foreground": "@palette.cream"
+  },
+  "interface": {
+    "foreground": "@palette.creamBright"
+  },
+  "struct": {
+    "foreground": "@palette.cream"
+  },
+  "type": {
+    "foreground": "@palette.cream"
+  },
+  "type.defaultLibrary": {
+    "foreground": "@palette.rose"
+  },
+  "type.defaultLibrary:go": {
+    "foreground": "@palette.rose"
+  },
+  "typeParameter": {
+    "foreground": "@palette.creamBright"
+  },
+  "parameter": {
+    "foreground": "@palette.fg1",
+    "italic": true
+  },
+  "variable": {
+    "foreground": "@palette.fg0"
+  },
+  "variable.defaultLibrary": {
+    "foreground": "@palette.rose"
+  },
+  "variable.readonly": {
+    "foreground": "@palette.warmBright"
+  },
+  "variable.readonly:javascript": {
+    "foreground": "@palette.fg0"
+  },
+  "variable.readonly:javascriptreact": {
+    "foreground": "@palette.fg0"
+  },
+  "variable.readonly:typescript": {
+    "foreground": "@palette.fg0"
+  },
+  "variable.readonly:typescriptreact": {
+    "foreground": "@palette.fg0"
+  },
+  "variable.readonly.defaultLibrary:go": {
+    "foreground": "@palette.rose"
+  },
+  "variable.typeHint:python": {
+    "foreground": "@palette.cream"
+  },
+  "property": {
+    "foreground": "@palette.cyan"
+  },
+  "property.readonly": {
+    "foreground": "@palette.cyan"
+  },
+  "property.readonly:javascript": {
+    "foreground": "@palette.cyan"
+  },
+  "property.readonly:javascriptreact": {
+    "foreground": "@palette.cyan"
+  },
+  "property.readonly:typescript": {
+    "foreground": "@palette.cyan"
+  },
+  "property.readonly:typescriptreact": {
+    "foreground": "@palette.cyan"
+  },
+  "enumMember": {
+    "foreground": "@palette.rose"
+  },
+  "decorator": {
+    "foreground": "@palette.rose"
+  },
+  "function": {
+    "foreground": "@palette.green"
+  },
+  "function.defaultLibrary": {
+    "foreground": "@palette.greenBright"
+  },
+  "function.decorator:python": {
+    "foreground": "@palette.rose"
+  },
+  "method": {
+    "foreground": "@palette.green"
+  },
+  "method.async": {
+    "foreground": "@palette.greenBright",
+    "italic": true
+  },
+  "macro": {
+    "foreground": "@palette.pink"
+  },
+  "label": {
+    "foreground": "@palette.pink"
+  },
+  "comment": {
+    "foreground": "@palette.muted",
+    "italic": true
+  },
+  "string": {
+    "foreground": "@palette.greenBright"
+  },
+  "keyword": {
+    "foreground": "@palette.pink"
+  },
+  "number": {
+    "foreground": "@palette.warmBright"
+  },
+  "regexp": {
+    "foreground": "@palette.cyanBright"
+  },
+  "operator": {
+    "foreground": "@palette.rose"
+  },
+  "builtinAttribute.attribute.library:rust": {
+    "foreground": "@palette.green"
+  },
+  "generic.attribute:rust": {
+    "foreground": "@palette.fg0"
+  },
+  "tomlArrayKey": {
+    "foreground": "@palette.pink"
+  },
+  "tomlTableKey": {
+    "foreground": "@palette.pink"
+  },
+  "heading": {
+    "foreground": "@palette.pink",
+    "bold": true
+  },
+  "text.emph": {
+    "foreground": "@palette.fg1",
+    "italic": true
+  },
+  "text.strong": {
+    "foreground": "@palette.creamBright",
+    "bold": true
+  },
+  "text.math": {
+    "foreground": "@palette.cyanBright"
+  }
+}
